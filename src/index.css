@@ -1,0 +1,33 @@
+@import "tailwindcss";
+body{
+    background-color: black;
+    color: white;
+}
+/* Hide scrollbar for Chrome, Safari and Edge */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for Firefox */
+html {
+  scrollbar-width: none;
+}
+
+/* Hide scrollbar for IE and old Edge */
+body {
+  -ms-overflow-style: none;
+}
+
+@keyframes flip {
+  0%, 80%, 100% {
+    transform: rotateY(0deg) translateY(0);
+  }
+
+  40% {
+    transform: rotateY(180deg) translateY(-10px);
+  }
+
+  60% {
+    transform: rotateY(360deg) translateY(0);
+  }
+}
